@@ -1,0 +1,46 @@
+/* ═══════════════════════════════════════
+   ALLBIRDS MEGA-MENU NAVIGATION CSS
+═══════════════════════════════════════ */
+
+/* ── Legacy mobile classes ── */
+.mobile {
+  z-index: 99;
+  position: fixed;
+  left: 0;
+  top: 70px;
+  right: 0;
+  transition: all 0.35s ease;
+  animation: slideDown 0.4s ease forwards;
+}
+.desktop {
+  top: -500px;
+  transition: all 0.4s ease-out;
+}
+
+@keyframes slideDown {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(0); }
+}
+
+/* ── Mega Menu Panel ── */
+.mega-menu-panel {
+  box-shadow: 0 16px 48px -12px rgba(0, 0, 0, 0.15),
+              0 8px 24px -8px rgba(0, 0, 0, 0.1);
+}
+
+/* ── Link hover underline grows from left ── */
+.mega-link span::after {
+  transition: width 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* ── Smooth scrollable mobile menu ── */
+.max-h-\[80vh\] {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── Nav shadow on scroll ── */
+.shadow-nav {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06),
+              0 4px 12px rgba(0, 0, 0, 0.04);
+}
